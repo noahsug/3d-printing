@@ -20,6 +20,10 @@ Answer the practical question “Would you print this file on this printer?” W
 
 ## Challenge the design
 
+Walk through every component and each distinct feature on it. Ask what would change if you left it out during printing, assembly or use, or in the finished appearance. Keep deliberate visual details. When a feature does useful work, check whether an adjacent feature could do that job as well with a small change. Identify the contact, clearance or other property that would have to be preserved.
+
+In a review-only pass, point out what can go and why. When making fixes, remove geometry that serves no purpose and combine features where you can verify that the simpler design preserves the intended function and appearance.
+
 Pick the most plausible way this particular print could fail and identify what measurement would expose it. The following checks apply according to the job.
 
 | Question | Evidence to inspect |
@@ -32,7 +36,7 @@ Pick the most plausible way this particular print could fail and identify what m
 
 ## Review independently and close the loop
 
-During a full print finalization, have a separate reviewer examine the original artifact read-only when delegation is available and authorized. Give them the project, printer, constraints and intended use. Ask them to try to disprove fit, strength, layer support, plate clearance and material estimates with measurements or specific layers. Collect their findings before sharing your proposed fixes. When a separate reviewer is unavailable, do a second falsification pass and describe it as a self-review.
+During a full print finalization, have a separate reviewer examine the original artifact read-only when delegation is available and authorized. Give them the project, printer, constraints and intended use. Ask them which features they would remove or combine and why. Have them challenge fit, strength, layer support, plate clearance and material estimates with measurements or specific layers. Collect their findings before sharing your proposed fixes. When a separate reviewer is unavailable, do a second falsification pass and describe it as a self-review.
 
 For each finding, establish whether it actually affects this project. Separate a blocked print, an avoidable quality risk, an optional optimization and a question a physical test must settle. If the user asked for fixes, apply the smallest evidenced changes to a temporary project copy, re-slice every affected plate, and verify the final package. Recheck geometry, colors, placements, plate identities, warnings and the specific failing layers. Replace the current project in place after checking it has not changed on disk during review. Keep alternate slices in temporary storage.
 
