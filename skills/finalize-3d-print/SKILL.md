@@ -20,9 +20,11 @@ Answer the practical question “Would you print this file on this printer?” W
 
 ## Challenge the design
 
-Walk through every component and each distinct feature on it. Ask what would change if you left it out during printing, assembly or use, or in the finished appearance. Keep deliberate visual details. When a feature does useful work, check whether an adjacent feature could do that job as well with a small change. Identify the contact, clearance or other property that would have to be preserved.
+Favor the simplest design that meets the user's goals. Walk through every component and each distinct feature on it. Ask what would change if you left it out during printing, assembly or use, or in the finished appearance. Preserve the appearance the user chose. Add decorative features only when the user asks for them.
 
-In a review-only pass, point out what can go and why. When making fixes, remove geometry that serves no purpose and combine features where you can verify that the simpler design preserves the intended function and appearance.
+For each useful feature, ask whether existing geometry could do the same job equally well. For example, a contact may be essential even when the extra material carrying it can go. Check where the contact would move and what travel or clearance it still needs. If the simpler version works, recommend it in the final review. If equivalence is uncertain, name the measurement or fit test that would settle it.
+
+In a review-only pass, point out what can go and why. When making fixes, remove purposeless geometry and consolidate redundant features after verifying that the remaining design preserves function and the user's chosen appearance.
 
 Pick the most plausible way this particular print could fail and identify what measurement would expose it. The following checks apply according to the job.
 
